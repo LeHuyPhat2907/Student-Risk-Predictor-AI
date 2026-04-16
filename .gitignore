@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+X_train_ready.csv
+X_test_ready.csv
+y_train_ready.csv
+y_test_ready.csv
